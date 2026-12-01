@@ -256,7 +256,6 @@ spotless {
         formatAnnotations().removeTypeAnnotation('NotNull').removeTypeAnnotation('NotBlank')
         removeUnusedImports()
         forbidWildcardImports()
-        shortenFullyQualifiedTypes()
     }
     format 'VividusPlugins', {
         target '**/*.steps'
